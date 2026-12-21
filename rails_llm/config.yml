@@ -1,0 +1,14 @@
+colang_version: "1.0"
+models:
+  - type: main
+    engine: openai
+    model: set-by-agent.py
+    parameters:
+      base_url: set-by-agent.py
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output

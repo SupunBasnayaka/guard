@@ -1,0 +1,5 @@
+nemoguardrails==0.25.0
+langsmith==0.18.1
+logfire==6.3.0
+pydantic==2.14.4
+python-dotenv==1.2.4

@@ -1,0 +1,14 @@
+define bot refuse to respond
+  "BLOCKED"
+
+define flow check input
+  $ok = execute check_input_action
+  if not $ok
+    bot refuse to respond
+    stop
+
+define flow check output
+  $ok = execute check_output_action
+  if not $ok
+    bot refuse to respond
+    stop
